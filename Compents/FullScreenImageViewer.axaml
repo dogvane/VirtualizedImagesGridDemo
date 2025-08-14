@@ -1,0 +1,34 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="VirtualizedImagesGridDemo.Compents.FullScreenImageViewer"
+        Title="Full Screen Image"
+        WindowState="Maximized"
+        WindowStartupLocation="CenterScreen"
+        Background="Black"
+        KeyDown="Window_KeyDown"
+        PointerPressed="Window_PointerPressed"
+        PointerMoved="Window_PointerMoved"
+        PointerReleased="Window_PointerReleased"
+        PointerWheelChanged="Window_PointerWheelChanged">
+    <Grid>
+        <Image x:Name="ImageViewer" Stretch="None" />
+        
+        <!-- 半透明的图片信息面板 -->
+        <Border x:Name="InfoPanel" 
+                VerticalAlignment="Bottom" 
+                HorizontalAlignment="Center"
+                Background="#80000000"
+                CornerRadius="4"
+                Margin="0,0,0,10"
+                Padding="10,5">
+            <StackPanel Orientation="Horizontal" Spacing="15">
+                <TextBlock x:Name="ImageNameText" Foreground="White" />
+                <TextBlock x:Name="ImageSizeText" Foreground="White" />
+                <TextBlock x:Name="ZoomRatioText" Foreground="White" />
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>
